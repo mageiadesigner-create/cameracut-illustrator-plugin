@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CameraCut AI</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="panel">
+        <header class="header">
+            <div class="brand">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 9V4h5" />
+                    <path d="M15 4h5v5" />
+                    <path d="M20 15v5h-5" />
+                    <path d="M9 20H4v-5" />
+                    <circle cx="12" cy="12" r="3" />
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-title">CameraCut AI</span>
+                    <span class="brand-sub" id="appVersionBadge">AI 2026 Edition</span>
+                </div>
+            </div>
+            <button id="btnRefresh" class="icon-btn" title="Refresh status" aria-label="Refresh status">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="23 4 23 10 17 10"></polyline>
+                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                </svg>
+            </button>
+        </header>
+
+        <main class="actions">
+            <button id="btnOutput" class="action-btn primary">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span id="lblOutput">Send to Plotter</span>
+            </button>
+
+            <button id="btnAddMark" class="action-btn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 8V3h5"></path>
+                    <path d="M16 3h5v5"></path>
+                    <path d="M21 16v5h-5"></path>
+                    <path d="M8 21H3v-5"></path>
+                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+                <span id="lblAddMark">Add Mark</span>
+            </button>
+
+            <button id="btnSettings" class="action-btn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+                <span id="lblSettings">Setting</span>
+            </button>
+        </main>
+
+        <section class="status-card">
+            <div class="status-row">
+                <span class="status-label" id="lblAppState">CameraCutAI</span>
+                <span class="status-value" id="valAppState"><span class="dot"></span>Checking...</span>
+            </div>
+            <div class="status-row">
+                <span class="status-label" id="lblSelState">Selection</span>
+                <span class="status-value" id="valSelState">—</span>
+            </div>
+        </section>
+
+        <div id="toast" class="toast hidden" role="status"></div>
+    </div>
+
+    <script src="js/CSInterface.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

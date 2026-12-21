@@ -1,0 +1,14 @@
+# Proprietary vendor binaries (users install official CameraCutAI separately)
+CameraCutAI_App/
+
+# Compiled bridge binary (built automatically from CameraCutBridge.cs during install)
+com.cameracut.ai2026/bin/CameraCutBridge.exe
+*.exe
+*.pdb
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.job
